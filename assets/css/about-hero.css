@@ -540,7 +540,7 @@ body:not(.home-page) .site-header:not(.sticky-menu) .wionmenu-toggle span::after
 .statement-headline {
   font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(32px, 3.8vw, 48px);
-  font-weight: 800 !important;
+  font-weight: 600 !important;
   line-height: 1.22;
   letter-spacing: -0.035em;
   color: #0c0c0e;
