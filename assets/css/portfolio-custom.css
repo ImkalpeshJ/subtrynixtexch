@@ -28,7 +28,7 @@
 .case-studies-eyebrow,
 .case-studies-badge {
   display: inline-block;
-  font-family: 'SatoshiBold', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -58,9 +58,9 @@
 }
 
 .case-studies-display-title {
-  font-family: 'SatoshiBold', 'SatoshiBlack', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(36px, 4.2vw, 54px);
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.15;
   letter-spacing: -0.035em;
   color: #0c0c0e;
@@ -69,7 +69,7 @@
 }
 
 .case-studies-subtitle {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(16px, 1.35vw, 18px);
   font-weight: 400;
   line-height: 1.66;
@@ -247,7 +247,7 @@
 }
 
 .cs-logo-gloqr {
-  font-family: 'SatoshiBold', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 27px;
   font-weight: 800;
   color: #e31e24;
@@ -264,7 +264,7 @@
 }
 
 .cs-logo-urvisa {
-  font-family: 'SatoshiBold', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 26px;
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -279,7 +279,7 @@
 }
 
 .cs-logo-sme {
-  font-family: 'SatoshiBold', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 25px;
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -291,7 +291,7 @@
 
 .cs-logo-sme .brand-orange {
   color: #f95700;
-  font-family: 'SatoshiBlack', 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
 }
 
 /* Accent Horizontal Lines */
@@ -315,7 +315,7 @@
 
 /* Headlines */
 .cs-card-headline {
-  font-family: 'SatoshiBold', 'SatoshiBlack', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(23px, 1.85vw, 28px);
   font-weight: 800;
   line-height: 1.18;
@@ -331,7 +331,7 @@
   gap: 10px;
   padding: 10.5px 22px;
   border-radius: 9999px;
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 13.5px;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -549,7 +549,7 @@
 }
 
 .cs-card-headline {
-  font-family: 'SatoshiBold', 'SatoshiBlack', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(28px, 2.2vw, 34px);
   font-weight: 800;
   line-height: 1.18;
@@ -558,7 +558,7 @@
 }
 
 .cs-card-narrative {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(14px, 1.05vw, 15px);
   font-weight: 400;
   line-height: 1.62;
@@ -580,7 +580,7 @@
   gap: 10px;
   padding: 10px 22px;
   border-radius: 9999px;
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: -0.01em;

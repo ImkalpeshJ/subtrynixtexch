@@ -132,7 +132,7 @@ header.site-header.hide-on-footer,
   align-items: center !important;
   justify-content: center !important;
   padding: 7px 18px !important;
-  font-family: SatoshiMedium, 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   font-size: 14.5px !important;
   font-weight: 550 !important;
   letter-spacing: -0.01em !important;
@@ -171,7 +171,7 @@ header.site-header.hide-on-footer,
 .wionheader-section .wiondefault-btn.wionheader-btn {
   background-color: #000000 !important;
   color: #ffffff !important;
-  font-family: SatoshiMedium, 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   font-size: 14.5px !important;
   font-weight: 600 !important;
   letter-spacing: -0.01em !important;
@@ -549,9 +549,9 @@ header.site-header.hide-on-footer,
 
 /* Main Display Title (H1) — Increased Font Size */
 .hero-banner-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(48px, 5.8vw, 92px) !important;
-  font-weight: 800 !important;
+  font-weight: 400 !important;
   line-height: 1.1 !important;
   letter-spacing: -0.038em !important;
   color: #0b132a !important;
@@ -562,9 +562,9 @@ header.site-header.hide-on-footer,
 
 /* Value Proposition Subtitle (H2) */
 .hero-banner-subtitle {
-  font-family: 'SatoshiRegular', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(17px, 1.35vw, 22px) !important;
-  font-weight: 400 !important;
+  font-weight: 300 !important;
   line-height: 1.68 !important;
   letter-spacing: -0.01em !important;
   color: #475569 !important;

@@ -353,10 +353,10 @@
           </div>
 
           <div class="career-stats-grid">
-            <!-- Stat 1: 5+ -->
+            <!-- Stat 1: 50+ -->
             <div class="career-stat-card" data-aos="fade-up" data-aos-delay="100">
-              <div class="career-stat-number">5+</div>
-              <p class="career-stat-desc">Countries where our team works remotely</p>
+              <div class="career-stat-number">50+</div>
+              <p class="career-stat-desc">Digital solutions delivered for businesses worldwide</p>
             </div>
 
             <!-- Stat 2: 20+ -->
@@ -371,10 +371,10 @@
               <p class="career-stat-desc">Remote collaboration across the team</p>
             </div>
 
-            <!-- Stat 4: 8+ -->
+            <!-- Stat 4: 24/7 -->
             <div class="career-stat-card" data-aos="fade-up" data-aos-delay="250">
-              <div class="career-stat-number">8+</div>
-              <p class="career-stat-desc">Years building tools for better daily planning</p>
+              <div class="career-stat-number">24/7</div>
+              <p class="career-stat-desc">Ideas moving from concept to reality</p>
             </div>
           </div>
         </div>
@@ -779,28 +779,44 @@
           submitBtn.innerHTML = '<span>Submitting application...</span>';
 
           const formData = new FormData(form);
+          if (!resumeInput || !resumeInput.files || resumeInput.files.length === 0) {
+            formData.delete('Resume / CV');
+          }
           const role = formRoleInput ? formRoleInput.value : 'Open Position';
           const dept = formDeptInput ? formDeptInput.value : 'General';
           formData.append('_subject', 'New Job Application: ' + role + ' (' + dept + ')');
+
+          const controller = new AbortController();
+          const timeoutId = setTimeout(function () { controller.abort(); }, 20000);
 
           fetch('https://formsubmit.co/ajax/contact@trynixtech.in', {
             method: 'POST',
             headers: {
               'Accept': 'application/json'
             },
-            body: formData
+            body: formData,
+            signal: controller.signal
           })
-          .then(function (res) {
-            return res.json();
+          .then(async function (res) {
+            clearTimeout(timeoutId);
+            const data = await res.json().catch(function () { return {}; });
+            if (!res.ok || data.success === false || data.success === 'false') {
+              throw new Error(data.message || 'Could not submit application.');
+            }
+            return data;
           })
-          .then(function (data) {
+          .then(function () {
             form.reset();
             form.style.display = 'none';
             successBlock.classList.add('visible');
             dropzoneText.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 6px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg><div><strong>Click to upload</strong> or drag and drop your resume</div>';
           })
           .catch(function (err) {
-            alert('Could not submit application. Please check your connection or email contact@trynixtech.in');
+            clearTimeout(timeoutId);
+            const msg = (err && err.name === 'AbortError')
+              ? 'Request timed out. Please try again or email contact@trynixtech.in'
+              : ((err && err.message) ? err.message : 'Could not submit application. Please check your connection or email contact@trynixtech.in');
+            alert(msg);
           })
           .finally(function () {
             submitBtn.disabled = false;

@@ -70,7 +70,7 @@ body .wionheader-section.hide-on-footer,
 
 /* Tagline Paragraph */
 .trynix-footer-tagline {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15.5px;
   line-height: 1.68;
   color: #94a3b8;
@@ -90,7 +90,7 @@ body .wionheader-section.hide-on-footer,
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15px;
   color: #cbd5e1;
 }
@@ -165,7 +165,7 @@ body .wionheader-section.hide-on-footer,
 }
 
 .trynix-footer-nav-col h4 {
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -184,7 +184,7 @@ body .wionheader-section.hide-on-footer,
 }
 
 .trynix-footer-nav-col ul li a {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15px;
   line-height: 1.4;
   color: #e2e8f0;
@@ -235,7 +235,7 @@ body .wionheader-section.hide-on-footer,
   transform: translateY(-50%);
   background: #ffffff;
   color: #0c0c0e;
-  font-family: 'SatoshiMedium', 'SatoshiBold', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 700;
   padding: 10px 26px;
@@ -264,7 +264,7 @@ body .wionheader-section.hide-on-footer,
 }
 
 .trynix-footer-mission {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   line-height: 1.62;
   color: rgba(255, 255, 255, 0.52);
@@ -279,7 +279,7 @@ body .wionheader-section.hide-on-footer,
 }
 
 .trynix-footer-legal-links a {
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -309,9 +309,9 @@ body .wionheader-section.hide-on-footer,
 }
 
 .trynix-footer-giant-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(70px, 13vw, 190px);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 0.82;
   letter-spacing: -0.04em;
   color: #262629;

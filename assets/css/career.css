@@ -11,7 +11,7 @@ body.career-body {
   padding: 0 !important;
   background-color: #ffffff;
   color: #101828;
-  font-family: SatoshiRegular, 'Satoshi', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   overflow-x: hidden;
   position: relative;
 }
@@ -98,7 +98,7 @@ body.career-body {
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   font-weight: 500;
   color: #344054;
@@ -141,7 +141,7 @@ body.career-body {
 
 /* Main Hero Heading */
 .career-hero-title {
-  font-family: SatoshiBold, 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: clamp(38px, 4.8vw, 62px) !important;
   font-weight: 800 !important;
   line-height: 1.12 !important;
@@ -152,7 +152,7 @@ body.career-body {
 
 /* Hero Subtitle */
 .career-hero-subtitle {
-  font-family: SatoshiRegular, 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: clamp(17px, 1.25vw, 20px) !important;
   font-weight: 400 !important;
   line-height: 1.65 !important;
@@ -186,7 +186,7 @@ body.career-body {
   justify-content: center;
   padding: 8px 18px;
   border-radius: 9999px;
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   font-weight: 500;
   line-height: 1.3;
@@ -269,7 +269,7 @@ body.career-body {
 }
 
 .career-job-title {
-  font-family: SatoshiBold, 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: clamp(22px, 1.8vw, 26px) !important;
   font-weight: 700 !important;
   color: #101828 !important;
@@ -287,7 +287,7 @@ body.career-body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: SatoshiBold, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 18px;
   font-weight: 700;
   color: #101828;
@@ -316,7 +316,7 @@ body.career-body {
 
 /* Job Description */
 .career-job-desc {
-  font-family: SatoshiRegular, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: #475467;
@@ -340,7 +340,7 @@ body.career-body {
   border-radius: 9999px;
   border: 1px solid #d0d5dd;
   background: #ffffff;
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13.5px;
   font-weight: 500;
   color: #344054;
@@ -368,7 +368,7 @@ body.career-body {
 }
 
 .career-empty-state h4 {
-  font-family: SatoshiBold, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 20px;
   color: #101828;
   margin-bottom: 8px;
@@ -398,9 +398,9 @@ body.career-body {
 }
 
 .career-quote-text {
-  font-family: SatoshiBold, 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: clamp(32px, 3.8vw, 48px) !important;
-  font-weight: 700 !important;
+  font-weight: 400 !important;
   line-height: 1.25 !important;
   letter-spacing: -0.025em !important;
   color: #101828 !important;
@@ -433,7 +433,7 @@ body.career-body {
 }
 
 .career-author-name {
-  font-family: SatoshiBold, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   font-weight: 700;
   color: #101828;
@@ -441,7 +441,7 @@ body.career-body {
 }
 
 .career-author-role {
-  font-family: SatoshiRegular, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   color: #667085;
 }
@@ -485,7 +485,7 @@ body.career-body {
 .career-ticker-item {
   display: inline-flex;
   align-items: center;
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   letter-spacing: 0.01em;
   color: #f1f5f9;
@@ -571,7 +571,7 @@ body.career-body {
 
 .career-dialog-subtitle {
   display: inline-block;
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13px;
   color: #0284c7;
   background: #e0f2fe;
@@ -581,7 +581,7 @@ body.career-body {
 }
 
 .career-dialog-title {
-  font-family: SatoshiBold, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 26px;
   font-weight: 700;
   color: #0f172a;
@@ -601,7 +601,7 @@ body.career-body {
 
 .career-form-label {
   display: block;
-  font-family: SatoshiMedium, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #344054;
@@ -612,7 +612,7 @@ body.career-body {
 .career-form-textarea {
   width: 100%;
   padding: 11px 14px;
-  font-family: SatoshiRegular, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   color: #0f172a;
   background: #ffffff;
@@ -657,7 +657,7 @@ body.career-body {
   padding: 14px 20px;
   background: #0f172a;
   color: #ffffff;
-  font-family: SatoshiBold, 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   font-weight: 700;
   border: none;
@@ -791,7 +791,7 @@ body.career-body {
 }
 
 .career-job-role-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: 20px !important;
   font-weight: 700 !important;
   color: #0c0c0e !important;
@@ -803,7 +803,7 @@ body.career-body {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   color: #64748b;
   margin: 0;
@@ -813,7 +813,7 @@ body.career-body {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   color: #64748b;
   margin: 2px 0 0 0;
@@ -828,7 +828,7 @@ body.career-body {
 .career-apply-btn {
   background: #0c0c0e;
   color: #ffffff !important;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   font-weight: 700;
   padding: 10px 24px;
@@ -871,7 +871,7 @@ body.career-body {
 
 .career-team-badge {
   display: inline-block;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -884,7 +884,7 @@ body.career-body {
 }
 
 .career-team-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif !important;
+  font-family: 'Satoshi', sans-serif !important;
   font-size: clamp(28px, 3.2vw, 42px) !important;
   font-weight: 800 !important;
   line-height: 1.24 !important;
@@ -926,9 +926,9 @@ body.career-body {
 }
 
 .career-stat-number {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: clamp(44px, 4.2vw, 58px);
-  font-weight: 800;
+  font-weight: 400;
   color: #0c0c0e;
   line-height: 1;
   letter-spacing: -0.035em;
@@ -936,7 +936,7 @@ body.career-body {
 }
 
 .career-stat-desc {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   line-height: 1.55;
   color: #64748b;

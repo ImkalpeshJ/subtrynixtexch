@@ -291,7 +291,7 @@ body.services-page-body {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 999px;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -311,9 +311,9 @@ body.services-page-body {
 }
 
 .services-banner-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 44px;
-  font-weight: 700;
+  font-weight: 400;
   color: #ffffff;
   line-height: 1.16;
   letter-spacing: -0.03em;
@@ -328,7 +328,7 @@ body.services-page-body {
 }
 
 .services-banner-sub {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.82);
@@ -347,7 +347,7 @@ body.services-page-body {
 }
 
 .services-narrative-text {
-  font-family: 'SatoshiMedium', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(24px, 2.7vw, 38px);
   font-weight: 500;
   line-height: 1.28;
@@ -359,7 +359,7 @@ body.services-page-body {
 
 .services-narrative-text strong,
 .services-narrative-text b {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-weight: 700;
 }
 
@@ -422,7 +422,7 @@ body.services-page-body {
 
 /* Service Title */
 .service-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(30px, 3.4vw, 42px);
   font-weight: 700;
   color: #0f172a;
@@ -473,7 +473,7 @@ body.services-page-body {
 }
 
 .service-sublist li {
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15px;
   font-weight: 500;
   color: #334155;
@@ -513,7 +513,7 @@ body.services-page-body {
 }
 
 .service-desc-text {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15px;
   line-height: 1.7;
   color: #475569;
@@ -524,7 +524,7 @@ body.services-page-body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #0f172a;
@@ -684,7 +684,7 @@ body.services-page-body {
 }
 
 .services-cta-headline {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(34px, 4.3vw, 56px);
   font-weight: 700;
   line-height: 1.18;
@@ -709,7 +709,7 @@ body.services-page-body {
   background-color: #ffffff;
   border: 1.5px solid #3b82f6;
   color: #111827;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   font-weight: 600;
   text-decoration: none;

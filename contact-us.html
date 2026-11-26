@@ -403,9 +403,10 @@
             <div class="form-success-banner" id="contactSuccessMsg">
               ✓ Thank you! Your message has been sent successfully. Our team will contact you shortly.
             </div>
+            <div class="form-error-banner" id="contactErrorMsg" role="alert"></div>
 
             <!-- Form -->
-            <form class="contact-form" id="contactUsForm">
+            <form class="contact-form" id="contactUsForm" action="https://formsubmit.co/contact@trynixtech.in" method="POST" enctype="multipart/form-data" novalidate>
               
               <!-- FormSubmit Free Tier Configurations -->
               <input type="hidden" name="_captcha" value="false">
@@ -417,10 +418,12 @@
                 <div class="form-field-group">
                   <label class="form-field-label" for="firstName">First name <span class="form-req-star">*</span></label>
                   <input type="text" id="firstName" name="First Name" class="form-text-input" placeholder="First name" required>
+                  <span class="form-field-error" id="firstNameError"></span>
                 </div>
                 <div class="form-field-group">
                   <label class="form-field-label" for="lastName">Last name <span class="form-req-star">*</span></label>
                   <input type="text" id="lastName" name="Last Name" class="form-text-input" placeholder="Last name" required>
+                  <span class="form-field-error" id="lastNameError"></span>
                 </div>
               </div>
 
@@ -429,24 +432,11 @@
                 <div class="form-field-group">
                   <label class="form-field-label" for="workEmail">Work email <span class="form-req-star">*</span></label>
                   <input type="email" id="workEmail" name="Work Email" class="form-text-input" placeholder="you@company.com" required>
+                  <span class="form-field-error" id="workEmailError"></span>
                 </div>
                 <div class="form-field-group">
                   <label class="form-field-label" for="phoneNumber">Phone number</label>
-                  <div class="form-phone-group">
-                    <div class="form-country-badge" title="India (+91)">
-                      <svg class="form-flag-icon" viewBox="0 0 640 480" width="18" height="13">
-                        <path fill="#f93" d="M0 0h640v160H0z"/>
-                        <path fill="#fff" d="M0 160h640v160H0z"/>
-                        <path fill="#128807" d="M0 320h640v160H0z"/>
-                        <circle cx="320" cy="240" r="40" fill="#008"/>
-                        <circle cx="320" cy="240" r="35" fill="#fff"/>
-                        <circle cx="320" cy="240" r="8" fill="#008"/>
-                      </svg>
-                      <span>+91</span>
-                      <span class="form-chevron" aria-hidden="true">&#9662;</span>
-                    </div>
-                    <input type="tel" id="phoneNumber" name="Phone Number" class="form-text-input" placeholder="70388 39010">
-                  </div>
+                  <input type="tel" id="phoneNumber" name="Phone Number" class="form-text-input" placeholder="+91 70388 39010">
                 </div>
               </div>
 
@@ -460,13 +450,14 @@
 
               <!-- Row 4: What are you looking for? (Pill Select Input) -->
               <div class="form-services-selector">
-                <label class="form-field-label" for="servicesRequired">What are you looking for?</label>
+                <label class="form-field-label" for="servicesRequired">What are you looking for? <span class="form-req-star">*</span></label>
                 <div class="form-select-pill-wrap">
                   <select id="servicesRequired" name="Services Required" class="form-select-pill" required>
-                    <option value="website development" selected>website development</option>
-                    <option value="UI/UX design">UI/UX design</option>
-                    <option value="AI solutions">AI solutions</option>
-                    <option value="Other (consultation)">Other (consultation)</option>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="Website Development">Website Development</option>
+                    <option value="UI/UX Design">UI/UX Design</option>
+                    <option value="AI Solutions">AI Solutions</option>
+                    <option value="Other (Consultation)">Other (Consultation)</option>
                   </select>
                   <div class="form-select-pill-arrow" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -474,6 +465,7 @@
                     </svg>
                   </div>
                 </div>
+                <span class="form-field-error" id="servicesRequiredError"></span>
               </div>
 
               <!-- Row 5: Tell us more about your project -->
@@ -481,6 +473,7 @@
                 <div class="form-field-group">
                   <label class="form-field-label" for="projectDescription">Tell us more about your project <span class="form-req-star">*</span></label>
                   <textarea id="projectDescription" name="Project Description" class="form-textarea" placeholder="Give a brief summary of what you are looking to build or design..." required></textarea>
+                  <span class="form-field-error" id="projectDescriptionError"></span>
                 </div>
               </div>
 
@@ -694,32 +687,159 @@
         });
       }
 
+      // 2. Field Validation Helpers
+      const firstNameInput = document.getElementById('firstName');
+      const lastNameInput = document.getElementById('lastName');
+      const emailInput = document.getElementById('workEmail');
+      const serviceSelect = document.getElementById('servicesRequired');
+      const descInput = document.getElementById('projectDescription');
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      function setFieldError(field, errorId, message) {
+        const errEl = document.getElementById(errorId);
+        if (!field) return;
+        if (message) {
+          field.classList.add('is-invalid');
+          if (errEl) {
+            errEl.textContent = message;
+            errEl.classList.add('visible');
+          }
+        } else {
+          field.classList.remove('is-invalid');
+          if (errEl) {
+            errEl.textContent = '';
+            errEl.classList.remove('visible');
+          }
+        }
+      }
+
+      function validateEmailField() {
+        const val = emailInput ? emailInput.value.trim() : '';
+        if (!val) {
+          setFieldError(emailInput, 'workEmailError', 'Please enter your work email.');
+          return false;
+        }
+        if (!emailRegex.test(val)) {
+          setFieldError(emailInput, 'workEmailError', 'Please enter a valid email address (e.g. name@company.com).');
+          return false;
+        }
+        setFieldError(emailInput, 'workEmailError', '');
+        return true;
+      }
+
+      function validateServiceField() {
+        if (!serviceSelect || !serviceSelect.value) {
+          setFieldError(serviceSelect, 'servicesRequiredError', 'Please select a service.');
+          return false;
+        }
+        setFieldError(serviceSelect, 'servicesRequiredError', '');
+        return true;
+      }
+
+      function validateRequiredText(field, errorId, msg) {
+        if (!field || !field.value.trim()) {
+          setFieldError(field, errorId, msg);
+          return false;
+        }
+        setFieldError(field, errorId, '');
+        return true;
+      }
+
+      if (emailInput) {
+        emailInput.addEventListener('blur', validateEmailField);
+        emailInput.addEventListener('input', function () {
+          if (emailInput.classList.contains('is-invalid')) {
+            validateEmailField();
+          }
+        });
+      }
+      if (serviceSelect) {
+        serviceSelect.addEventListener('change', validateServiceField);
+      }
+      if (firstNameInput) {
+        firstNameInput.addEventListener('input', function () {
+          if (firstNameInput.classList.contains('is-invalid')) {
+            validateRequiredText(firstNameInput, 'firstNameError', 'Please enter your first name.');
+          }
+        });
+      }
+      if (lastNameInput) {
+        lastNameInput.addEventListener('input', function () {
+          if (lastNameInput.classList.contains('is-invalid')) {
+            validateRequiredText(lastNameInput, 'lastNameError', 'Please enter your last name.');
+          }
+        });
+      }
+      if (descInput) {
+        descInput.addEventListener('input', function () {
+          if (descInput.classList.contains('is-invalid')) {
+            validateRequiredText(descInput, 'projectDescriptionError', 'Please tell us about your project.');
+          }
+        });
+      }
+
       // 3. Form Submission Handling (FormSubmit AJAX - Free Tier)
       const contactForm = document.getElementById('contactUsForm');
       const successBanner = document.getElementById('contactSuccessMsg');
+      const errorBanner = document.getElementById('contactErrorMsg');
       const submitBtn = document.getElementById('contactSubmitBtn');
 
       if (contactForm && successBanner && submitBtn) {
+        const defaultBtnHtml = submitBtn.innerHTML;
+
         contactForm.addEventListener('submit', function (e) {
           e.preventDefault();
+
+          successBanner.style.display = 'none';
+          if (errorBanner) {
+            errorBanner.style.display = 'none';
+            errorBanner.textContent = '';
+          }
+
+          const isFirstOk = validateRequiredText(firstNameInput, 'firstNameError', 'Please enter your first name.');
+          const isLastOk = validateRequiredText(lastNameInput, 'lastNameError', 'Please enter your last name.');
+          const isEmailOk = validateEmailField();
+          const isServiceOk = validateServiceField();
+          const isDescOk = validateRequiredText(descInput, 'projectDescriptionError', 'Please tell us about your project.');
+
+          if (!isFirstOk || !isLastOk || !isEmailOk || !isServiceOk || !isDescOk) {
+            const firstInvalid = contactForm.querySelector('.is-invalid');
+            if (firstInvalid) {
+              firstInvalid.focus();
+            }
+            return;
+          }
 
           submitBtn.disabled = true;
           submitBtn.style.opacity = '0.7';
           submitBtn.innerHTML = '<span>Sending message...</span>';
 
           const formData = new FormData(contactForm);
+          if (!fileInput || !fileInput.files || fileInput.files.length === 0) {
+            formData.delete('Attached File');
+          }
+
+          const controller = new AbortController();
+          const timeoutId = setTimeout(function () { controller.abort(); }, 20000);
 
           fetch('https://formsubmit.co/ajax/contact@trynixtech.in', {
             method: 'POST',
             headers: {
               'Accept': 'application/json'
             },
-            body: formData
+            body: formData,
+            signal: controller.signal
           })
-          .then(function (res) {
-            return res.json();
+          .then(async function (res) {
+            clearTimeout(timeoutId);
+            const data = await res.json().catch(function () { return {}; });
+            if (!res.ok || data.success === false || data.success === 'false') {
+              throw new Error(data.message || 'Submission failed. Please try again.');
+            }
+            return data;
           })
-          .then(function (data) {
+          .then(function () {
             successBanner.style.display = 'block';
             successBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             submitBtn.innerHTML = '<span>Message Sent!</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
@@ -729,13 +849,23 @@
             if (serviceSelect) {
               serviceSelect.selectedIndex = 0;
             }
-            const fileNameDisplay = document.getElementById('selectedFileName');
             if (fileNameDisplay) {
               fileNameDisplay.style.display = 'none';
             }
           })
           .catch(function (err) {
-            alert('Submission failed. Please check your internet connection or email us directly at contact@trynixtech.in');
+            clearTimeout(timeoutId);
+            submitBtn.innerHTML = defaultBtnHtml;
+            const msg = (err && err.name === 'AbortError')
+              ? 'Request timed out. FormSubmit is taking too long — please try again or email us at contact@trynixtech.in'
+              : ((err && err.message) ? err.message : 'Submission failed. Please check your internet connection or email us directly at contact@trynixtech.in');
+            if (errorBanner) {
+              errorBanner.textContent = '⚠ ' + msg;
+              errorBanner.style.display = 'block';
+              errorBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+              alert(msg);
+            }
           })
           .finally(function () {
             submitBtn.disabled = false;

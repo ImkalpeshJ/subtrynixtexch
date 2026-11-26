@@ -1145,7 +1145,7 @@ a.log-in-btn:hover:after {
   align-items: center !important;
   justify-content: center !important;
   padding: 7px 18px !important;
-  font-family: SatoshiMedium, 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   font-size: 14.5px !important;
   font-weight: 550 !important;
   letter-spacing: -0.01em !important;
@@ -1229,7 +1229,7 @@ header.site-header.hide-on-footer,
 .wionheader-section .wiondefault-btn.wionheader-btn {
   background-color: #000000 !important;
   color: #ffffff !important;
-  font-family: SatoshiMedium, 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   font-size: 14.5px !important;
   font-weight: 600 !important;
   letter-spacing: -0.01em !important;
@@ -1365,9 +1365,9 @@ header.site-header.hide-on-footer,
 
 /* Service Title */
 .trynix-services-section .service-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(28px, 3.4vw, 42px) !important;
-  font-weight: 700 !important;
+  font-weight: 400 !important;
   color: #0f172a !important;
   letter-spacing: -0.025em !important;
   line-height: 1.2 !important;
@@ -1590,7 +1590,7 @@ header.site-header.hide-on-footer,
 /* 3. Reduce Font Weight for Card Headlines ("Digitalizing Construction Operations", etc.) */
 .cs-design-card .cs-card-headline,
 .cs-card-headline {
-  font-family: 'SatoshiMedium', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-weight: 300 !important;
   line-height: 1.22 !important;
   letter-spacing: -0.02em !important;
@@ -1607,7 +1607,7 @@ header.site-header.hide-on-footer,
   padding: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 13px !important;
   font-weight: 700 !important;
   letter-spacing: 0.16em !important;
@@ -1691,7 +1691,7 @@ header.site-header.hide-on-footer,
 
 .why-choose-eyebrow {
   display: inline-block !important;
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 13px !important;
   font-weight: 700 !important;
   letter-spacing: 0.16em !important;
@@ -1701,9 +1701,9 @@ header.site-header.hide-on-footer,
 }
 
 .why-choose-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(34px, 4vw, 48px) !important;
-  font-weight: 700 !important;
+  font-weight: 400 !important;
   line-height: 1.15 !important;
   letter-spacing: -0.03em !important;
   color: #0f172a !important;
@@ -1711,7 +1711,7 @@ header.site-header.hide-on-footer,
 }
 
 .why-choose-subtitle {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(15px, 1.25vw, 17px) !important;
   line-height: 1.6 !important;
   color: #64748b !important;
@@ -1726,7 +1726,7 @@ header.site-header.hide-on-footer,
   border-radius: 9999px !important;
   border: 1.5px solid #e2e8f0 !important;
   background: #ffffff !important;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 14px !important;
   font-weight: 600 !important;
   color: #0f172a !important;
@@ -1834,7 +1834,7 @@ header.site-header.hide-on-footer,
   bottom: 18px !important;
   right: 20px !important;
   z-index: 2 !important;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: #ffffff !important;
@@ -1855,7 +1855,7 @@ header.site-header.hide-on-footer,
 
 /* Editorial Title */
 .why-choose-card-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: clamp(19px, 1.8vw, 22px) !important;
   font-weight: 700 !important;
   line-height: 1.32 !important;
@@ -1871,7 +1871,7 @@ header.site-header.hide-on-footer,
 
 /* Clean Editorial Description */
 .why-choose-card-desc {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 14.5px !important;
   line-height: 1.6 !important;
   color: #64748b !important;
@@ -1885,7 +1885,7 @@ header.site-header.hide-on-footer,
   align-items: center !important;
   gap: 8px !important;
   margin-top: auto !important;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif !important;
   font-size: 14px !important;
   font-weight: 600 !important;
   color: #0284c7 !important;
@@ -1912,6 +1912,19 @@ header.site-header.hide-on-footer,
     grid-template-columns: 1fr !important;
     gap: 32px !important;
   }
+}
+
+/* Global Heading Weights across all pages */
+h1 {
+  font-weight: 400 !important;
+}
+
+h2 {
+  font-weight: 300 !important;
+}
+
+h3 {
+  font-weight: 400 !important;
 }
 
 

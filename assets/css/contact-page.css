@@ -22,7 +22,7 @@ body.contact-page-body {
   max-width: 100% !important;
   overflow-x: hidden !important;
   background-color: #ffffff !important;
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   color: #09090b;
 }
 
@@ -78,7 +78,7 @@ body.contact-page-body {
 /* Eyebrow Tag: / GET IN TOUCH */
 .contact-eyebrow {
   display: inline-block;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -89,9 +89,9 @@ body.contact-page-body {
 
 /* Headline: Turn Your Ideas Into Reality */
 .contact-hero-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(34px, 3.8vw, 50px);
-  font-weight: 700;
+  font-weight: 400;
   color: #09090b;
   line-height: 1.15;
   letter-spacing: -0.03em;
@@ -100,7 +100,7 @@ body.contact-page-body {
 
 /* Description Text */
 .contact-hero-desc {
-  font-family: 'SatoshiRegular', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   line-height: 1.68;
   color: #52525b;
@@ -151,7 +151,7 @@ body.contact-page-body {
 }
 
 .contact-info-label {
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.05em;
@@ -161,7 +161,7 @@ body.contact-page-body {
 }
 
 .contact-info-val {
-  font-family: 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   font-weight: 700;
   color: #09090b;
@@ -187,7 +187,7 @@ body.contact-page-body {
 }
 
 .contact-follow-title {
-  font-family: 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   font-weight: 700;
   color: #09090b;
@@ -259,14 +259,14 @@ body.contact-page-body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   color: #09090b;
 }
 
 .form-badge-text {
-  font-family: 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -275,14 +275,14 @@ body.contact-page-body {
 }
 
 .form-sla-text {
-  font-family: 'SatoshiRegular', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13px;
   color: #71717a;
   text-align: right;
 }
 
 .form-card-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: clamp(24px, 2.3vw, 29px);
   font-weight: 700;
   color: #09090b;
@@ -292,7 +292,7 @@ body.contact-page-body {
 }
 
 .form-card-subtitle {
-  font-family: 'SatoshiRegular', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   color: #71717a;
   line-height: 1.55;
@@ -325,7 +325,7 @@ body.contact-page-body {
 }
 
 .form-field-label {
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13.5px;
   font-weight: 600;
   color: #18181b;
@@ -346,7 +346,7 @@ body.contact-page-body {
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 0 16px;
-  font-family: 'SatoshiRegular', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   color: #09090b;
   outline: none;
@@ -380,7 +380,7 @@ body.contact-page-body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13.5px;
   font-weight: 600;
   color: #18181b;
@@ -410,7 +410,7 @@ body.contact-page-body {
 }
 
 .form-services-selector .form-field-label {
-  font-family: 'SatoshiBold', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   font-weight: 700;
   color: #09090b;
@@ -430,7 +430,7 @@ body.contact-page-body {
   border: 1.5px solid #8e95a0;
   border-radius: 9999px;
   padding: 0 54px 0 28px;
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   color: #52525b;
   outline: none;
@@ -453,7 +453,7 @@ body.contact-page-body {
 }
 
 .form-select-pill option {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   color: #09090b;
   background-color: #ffffff;
@@ -488,7 +488,7 @@ body.contact-page-body {
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 14px 16px;
-  font-family: 'SatoshiRegular', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14.5px;
   color: #09090b;
   outline: none;
@@ -555,7 +555,7 @@ body.contact-page-body {
 }
 
 .form-attach-title {
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13.5px;
   font-weight: 600;
   color: #18181b;
@@ -563,7 +563,7 @@ body.contact-page-body {
 }
 
 .form-attach-sub {
-  font-family: 'SatoshiRegular', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 12px;
   color: #71717a;
 }
@@ -578,7 +578,7 @@ body.contact-page-body {
 
 .form-file-selected-name {
   display: none;
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 12.5px;
   color: #09090b;
   font-weight: 600;
@@ -595,7 +595,7 @@ body.contact-page-body {
   border: none;
   border-radius: 12px;
   color: #ffffff;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15.5px;
   font-weight: 700;
   display: flex;
@@ -635,8 +635,39 @@ body.contact-page-body {
   padding: 14px 18px;
   margin-bottom: 20px;
   color: #065f46;
-  font-family: 'SatoshiMedium', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
+}
+
+.form-error-banner {
+  display: none;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  color: #991b1b;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+}
+
+.form-text-input.is-invalid,
+.form-select-pill.is-invalid,
+.form-textarea.is-invalid {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12) !important;
+}
+
+.form-field-error {
+  display: none;
+  color: #dc2626;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 12.5px;
+  margin-top: 6px;
+}
+
+.form-field-error.visible {
+  display: block;
 }
 
 /* --------------------------------------------------------------------------

@@ -41,7 +41,7 @@ html {
 
 body {
     color: var(--heading-color);
-    font-family: SatoshiRegular;
+    font-family: 'Satoshi';
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     vertical-align: baseline;
@@ -209,7 +209,7 @@ button {
 }
 
 .h1,.h2,.h3,.h4,.h5,.h6,h1,h2,h3,h4,h5,h6 {
-    font-family: SatoshiBold;
+    font-family: 'Satoshi';
     color: var(--heading-color);
     margin: 0
 }
@@ -4592,7 +4592,7 @@ img.social-hide {
     display: flex;
     gap: 15px;
     align-items: center;
-    font-family: SatoshiBold
+    font-family: 'Satoshi'
 }
 
 @media (max-width: 1399px) {
@@ -5328,7 +5328,7 @@ textarea::placeholder {
 .wiondefault-btn {
     padding: 17px 32px;
     font-weight: 700;
-    font-family: SatoshiRegular;
+    font-family: 'Satoshi';
     border-radius: 50px;
     border: 1px solid var(--heading-color);
     display: inline-flex;

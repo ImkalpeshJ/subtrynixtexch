@@ -65,7 +65,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: 'SatoshiMedium', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #64748b;
@@ -96,7 +96,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -133,9 +133,9 @@
 }
 
 .cs-detail-title {
-  font-family: 'SatoshiBold', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(34px, 4.6vw, 56px);
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.14;
   letter-spacing: -0.035em;
   color: #0c0c0e;
@@ -143,7 +143,7 @@
 }
 
 .cs-detail-lead {
-  font-family: 'SatoshiMedium', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(18px, 1.45vw, 22px);
   line-height: 1.62;
   color: #475569;
@@ -208,7 +208,7 @@
 }
 
 .cs-meta-label {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -218,7 +218,7 @@
 }
 
 .cs-meta-value {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 17px;
   font-weight: 700;
   color: #0c0c0e;
@@ -226,7 +226,7 @@
 }
 
 .cs-meta-value.services-list {
-  font-family: 'SatoshiMedium', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   color: #334155;
   line-height: 1.45;
@@ -249,7 +249,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -267,9 +267,9 @@
 }
 
 .cs-section-heading {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: clamp(26px, 2.7vw, 36px);
-  font-weight: 800;
+  font-weight: 300;
   line-height: 1.22;
   letter-spacing: -0.025em;
   color: #0c0c0e;
@@ -277,7 +277,7 @@
 }
 
 .cs-section-text {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 17.5px;
   line-height: 1.78;
   color: #475569;
@@ -338,7 +338,7 @@
 }
 
 .cs-feature-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 19px;
   font-weight: 700;
   color: #0c0c0e;
@@ -346,7 +346,7 @@
 }
 
 .cs-feature-desc {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 15px;
   line-height: 1.62;
   color: #64748b;
@@ -377,7 +377,7 @@
 }
 
 .cs-outcome-lead {
-  font-family: 'SatoshiMedium', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 18px;
   line-height: 1.65;
   color: #1e293b;
@@ -385,7 +385,7 @@
 }
 
 .cs-outcome-sub {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   line-height: 1.68;
   color: #475569;
@@ -412,7 +412,7 @@
 }
 
 .cs-tags-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -430,7 +430,7 @@
 }
 
 .cs-tag-item {
-  font-family: 'SatoshiMedium', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 13px;
   font-weight: 600;
   color: #334155;
@@ -498,7 +498,7 @@
 }
 
 .cs-cta-kicker {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -508,9 +508,9 @@
 }
 
 .cs-cta-headline {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: clamp(28px, 3.2vw, 42px);
-  font-weight: 800;
+  font-weight: 300;
   line-height: 1.18;
   letter-spacing: -0.03em;
   color: #ffffff;
@@ -518,7 +518,7 @@
 }
 
 .cs-cta-sub {
-  font-family: 'SatoshiRegular', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.72);
@@ -537,7 +537,7 @@
   gap: 12px;
   background: #ffffff;
   color: #0c0c0e;
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   font-weight: 700;
   padding: 16px 36px;
@@ -589,7 +589,7 @@
 }
 
 .cs-pager-label {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -598,7 +598,7 @@
 }
 
 .cs-pager-title {
-  font-family: 'SatoshiBold', 'Satoshi', sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 16px;
   font-weight: 700;
   color: #0c0c0e;
